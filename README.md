@@ -20,3 +20,7 @@ npm install
 npm run dev     # dev-сервер, страница откроется в браузере
 npm run build   # сборка в папку dist
 ```
+
+## Ссылки
+
+- Репозиторий: https://github.com/Matbeyka2003/mesto-matvey_pi231v
